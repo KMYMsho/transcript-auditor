@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transcript-auditor"
+version = "0.1.0"
+description = "Zero-dependency deterministic CLI and library for auditing human and AI dialogue transcripts against behavioral metrics and hard-fail safety gates."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Sho Komiyama" }]
+keywords = ["llm-evaluation", "ai-safety", "guardrails", "transcript", "cli", "deterministic", "miti"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/KMYMsho/transcript-auditor"
+Repository = "https://github.com/KMYMsho/transcript-auditor"
+Issues = "https://github.com/KMYMsho/transcript-auditor/issues"
+
+[project.scripts]
+transcript-auditor = "transcript_auditor.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
